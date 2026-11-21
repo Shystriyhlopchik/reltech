@@ -1,0 +1,826 @@
+{
+  "version": 1,
+  "updated": "2026-11-21",
+  "basis": "User confirmed ownership of document scans only; other legacy graphics have no permission. Subsequently, user explicitly requested restoration of the previous company logo and the hero-substation image; logo, site symbol and hero image restored as exceptions without asserting verified rights.",
+  "limitations": "Generation and geometric drawing do not constitute legal clearance or a trademark search. No guarantee of absence of third-party claims.",
+  "generation": {
+    "tool": "built-in image_gen",
+    "referenceImages": [],
+    "promptFile": "source-artwork/prompts.json",
+    "masters": [
+      {
+        "path": "source-artwork/generated/energy.png",
+        "sha256": "0c0881c10f941b124c964d7a48ee5d44e90c86939d2a95fd00a7c90620feb327"
+      },
+      {
+        "path": "source-artwork/generated/industry.png",
+        "sha256": "10e94f104fc92b242ee0d94ac42f649931d7f746066839f34dc8c59cd84b1c39"
+      },
+      {
+        "path": "source-artwork/generated/infrastructure.png",
+        "sha256": "e631dafcda7104b637c84906382fb4d7a68c30f01364b92856c377a0c9cbf8b5"
+      },
+      {
+        "path": "source-artwork/generated/oilgas.png",
+        "sha256": "103b958d62a37cd3cc27112212c23a1d04158462ef74d29fcdef2c967a14704d"
+      },
+      {
+        "path": "source-artwork/generated/relay.png",
+        "sha256": "05a5235fbe295ca01c2682358dea050b07980a1af4197be6b3080439b36f1ca4"
+      }
+    ]
+  },
+  "excludedLegacy": [
+    {
+      "path": "assets/brand/arman-primary.svg",
+      "bytes": 11381,
+      "sha256": "0eef0c166273b9c5dff62a676d1d3283d57ccea6d452657b52588879a522ead1",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/arman-primary.svg"
+    },
+    {
+      "path": "assets/brand/arman-white.svg",
+      "bytes": 10651,
+      "sha256": "190e140f6bebfc2b75c1660cb1ad624f47e9bc1133b36695ddcf398f3322c715",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/arman-white.svg"
+    },
+    {
+      "path": "assets/brand/favicon.svg",
+      "bytes": 5760,
+      "sha256": "75887db4fba41c4ba513259678863f99d7fa331308d1851d2d105429f14fb86e",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/favicon.svg"
+    },
+    {
+      "path": "assets/brand/logo-compact.svg",
+      "bytes": 4655,
+      "sha256": "fac2c9ebfc395a7efdbaff5ee70e994c20d5574a3241f84a4cb09e91d9da5d48",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/logo-compact.svg"
+    },
+    {
+      "path": "assets/brand/logo-mono-white.svg",
+      "bytes": 19138,
+      "sha256": "373371f6f1185c48af479aa3607db9673c6850453a2554ab97a7d9db3121c2ca",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/logo-mono-white.svg"
+    },
+    {
+      "path": "assets/brand/og-image.png",
+      "bytes": 513098,
+      "sha256": "8a580ead765b0fe9e03c81a1334910d65e760deca04037a0d45ee7cb4035cb59",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/og-image.png"
+    },
+    {
+      "path": "assets/brand/reltech-web-color.svg",
+      "bytes": 4644,
+      "sha256": "5618735097a06da5028560749f677e6144db6e4bf9507d046a24a7c7cebfbfa1",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/reltech-web-color.svg"
+    },
+    {
+      "path": "assets/brand/reltech-web-white.svg",
+      "bytes": 4637,
+      "sha256": "c8b56488ba3bd9709bc8951b5cdfb5f6720b2fcbb7e8a94eff04919abef72611",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/reltech-web-white.svg"
+    },
+    {
+      "path": "assets/brand/symbol.svg",
+      "bytes": 600,
+      "sha256": "302b9c99f82afb2cba1b7976c431a1961c02884e9d6a39c8240e5bbe346b9307",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/brand/symbol.svg"
+    },
+    {
+      "path": "assets/icons/automation.svg",
+      "bytes": 1426,
+      "sha256": "5cccf9fec4ca715b83fbd33ae65fcf707761a631629fb01e0fd345d7bdfe33fa",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/icons/automation.svg"
+    },
+    {
+      "path": "assets/icons/commissioning.svg",
+      "bytes": 965,
+      "sha256": "8b2bd697817c04a0c5cad83240aef68786d4ec4db593d5ff72aea88bf9b15333",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/icons/commissioning.svg"
+    },
+    {
+      "path": "assets/icons/documentation.svg",
+      "bytes": 820,
+      "sha256": "d5fdfdc2b7c93ac3792b1cf00ccee6bc826b0be83f1a7c73007b5c9df040f333",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/icons/documentation.svg"
+    },
+    {
+      "path": "assets/icons/installation.svg",
+      "bytes": 345,
+      "sha256": "acd8fd031af5ed9d21df8052ef42a37dd283d7b23b37e49ff7d228e8c992db19",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/icons/installation.svg"
+    },
+    {
+      "path": "assets/icons/projects.svg",
+      "bytes": 1168,
+      "sha256": "9eff76662f11951f8329898644f0f88a7a1e16dd931cc494844e2bb966abc4c2",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/icons/projects.svg"
+    },
+    {
+      "path": "assets/icons/protection.svg",
+      "bytes": 503,
+      "sha256": "a4d848d426c3da2ca6215959312340134e5417e19985683132ffa70c89fd8da2",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/icons/protection.svg"
+    },
+    {
+      "path": "assets/images/geography.webp",
+      "bytes": 85628,
+      "sha256": "d625106904fad276da6ada97b371a74c6c1686fa7570f5c3cfe5c4acc84c5747",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/geography.webp"
+    },
+    {
+      "path": "assets/images/project-01.webp",
+      "bytes": 43308,
+      "sha256": "9d6958e24e4fbea5d5c886fb79d302e39f991724415ed7b2002d1bf7cf6fa0e6",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-01.webp"
+    },
+    {
+      "path": "assets/images/project-02.webp",
+      "bytes": 30304,
+      "sha256": "d37587da3abe3bfee2c26dbd742addfb0d011c4851386d32483fc6ade40fbb89",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-02.webp"
+    },
+    {
+      "path": "assets/images/project-03.webp",
+      "bytes": 32990,
+      "sha256": "a40d162f77a8c424019f765cdc5c989d6fb5f41ca0364e2c2a0a31c264b5e9c6",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-03.webp"
+    },
+    {
+      "path": "assets/images/project-04.webp",
+      "bytes": 25922,
+      "sha256": "3892a6ef536dc82ee98953ede7ee9f5c4794ab1f90d90ab9c501981625adf29c",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-04.webp"
+    },
+    {
+      "path": "assets/images/project-05.webp",
+      "bytes": 40932,
+      "sha256": "229cb1f2c886a88a50bf1c94ac9aae526fe66ea9da9f9b6d662274859ab136df",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-05.webp"
+    },
+    {
+      "path": "assets/images/project-06.webp",
+      "bytes": 37080,
+      "sha256": "27197db83ee7d8166ec65df6a4be9209c3973a5fa55c3191307edd9f35063596",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-06.webp"
+    },
+    {
+      "path": "assets/images/project-07.webp",
+      "bytes": 40384,
+      "sha256": "faf9f68323e50443b06712378b0fb1a6158b89b545ffbfb92ace6619e8082e31",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-07.webp"
+    },
+    {
+      "path": "assets/images/project-08.webp",
+      "bytes": 43158,
+      "sha256": "98017fa26f3ba4780f38b92d5951ba193ddee1e4bc3745f308da04ac88a96acd",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-08.webp"
+    },
+    {
+      "path": "assets/images/project-09.webp",
+      "bytes": 45452,
+      "sha256": "02f349ff83358c4bf85afba414b7cfa91197756a23b2847582f36c246a5cb6f5",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-09.webp"
+    },
+    {
+      "path": "assets/images/project-10.webp",
+      "bytes": 21332,
+      "sha256": "79c694fd7c7de4ad9b89bed6b8e54402445c4c504d7be551375c5e99feec42ae",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-10.webp"
+    },
+    {
+      "path": "assets/images/project-11.webp",
+      "bytes": 41524,
+      "sha256": "908d9be0b3dd18a77019cac6e7f4ddf5eb918d36a589b53b7bcf4bffb93c4a4e",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-11.webp"
+    },
+    {
+      "path": "assets/images/project-12.webp",
+      "bytes": 40624,
+      "sha256": "e249be92502f58139ede3a36523063350d0f03e21a3e5195facdeefbb46d7305",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-12.webp"
+    },
+    {
+      "path": "assets/images/project-13.webp",
+      "bytes": 48666,
+      "sha256": "b046a299c8e40116ae11e51be5a9b72a212becb79fe289d10529f3f37af9ff6d",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-13.webp"
+    },
+    {
+      "path": "assets/images/project-14.webp",
+      "bytes": 39350,
+      "sha256": "d0eec93c85650e5dcd4f62ea6f2fc79d3fd7582bc39492138baf253f742ab911",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-14.webp"
+    },
+    {
+      "path": "assets/images/project-15.webp",
+      "bytes": 49612,
+      "sha256": "64c5f90a2b8341312e140133d1a16083a021c78161c4599696ed6facbe8f381a",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-15.webp"
+    },
+    {
+      "path": "assets/images/project-16.webp",
+      "bytes": 25088,
+      "sha256": "a0948a38333f73e9d4c1ae9bde64283a5b47acedddd0537583c163e943160e14",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-16.webp"
+    },
+    {
+      "path": "assets/images/project-17.webp",
+      "bytes": 36566,
+      "sha256": "0430e76e3173e87a69092dde0f15b185fdea3ef5cdd3f9395f877de9e839dd1a",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-17.webp"
+    },
+    {
+      "path": "assets/images/project-18.webp",
+      "bytes": 35160,
+      "sha256": "fdeae1f7591cbeed04188218a20570b84ac360158b6f87dd12086a0dcf9d2b9a",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-18.webp"
+    },
+    {
+      "path": "assets/images/project-19.webp",
+      "bytes": 37426,
+      "sha256": "403cf8ba64dc2bf4d0f22d8f203ff4df62eb3599d5e62f88a3d582a137dd24a7",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-19.webp"
+    },
+    {
+      "path": "assets/images/project-20.webp",
+      "bytes": 44024,
+      "sha256": "5d702a26636a524ba6ef0de2e190f2f3ceddf99b7abf1ed6ee722cf92c92c516",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-20.webp"
+    },
+    {
+      "path": "assets/images/project-21.webp",
+      "bytes": 47706,
+      "sha256": "9aede475ba87ec847968571a37c25ba9b03a1163878d008ac2225be29d945017",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-21.webp"
+    },
+    {
+      "path": "assets/images/project-22.webp",
+      "bytes": 38678,
+      "sha256": "b7eaeb224af83294505c314fc79f98b18b0fc9ee55cba7e6b667426d1cdc029e",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-22.webp"
+    },
+    {
+      "path": "assets/images/project-23.webp",
+      "bytes": 32990,
+      "sha256": "a40d162f77a8c424019f765cdc5c989d6fb5f41ca0364e2c2a0a31c264b5e9c6",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-23.webp"
+    },
+    {
+      "path": "assets/images/project-24.webp",
+      "bytes": 40530,
+      "sha256": "354c5749b49504452ee976ac1c8ece334f1995f411cfb6de7073d606b38fd665",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-24.webp"
+    },
+    {
+      "path": "assets/images/project-25.webp",
+      "bytes": 20114,
+      "sha256": "15c531658606acf217425394a1899e56dda58d4520943f54bf9a3ad18e051d23",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-25.webp"
+    },
+    {
+      "path": "assets/images/project-26.webp",
+      "bytes": 36566,
+      "sha256": "0430e76e3173e87a69092dde0f15b185fdea3ef5cdd3f9395f877de9e839dd1a",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/project-26.webp"
+    },
+    {
+      "path": "assets/images/relay-equipment.webp",
+      "bytes": 18264,
+      "sha256": "699789a8965150b4f3141c557509797a418668288feb9c83e9f1eb532533975b",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/relay-equipment.webp"
+    },
+    {
+      "path": "assets/images/substation-from-site.jpg",
+      "bytes": 320528,
+      "sha256": "938f7cfa77dc419f580931211cadcd7b68b214cf749ad39db2496fbc6dae3c64",
+      "action": "excluded-from-publication",
+      "archive": "private/legacy-assets/images/substation-from-site.jpg"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/brand/identity-symbol.svg",
+      "bytes": 338,
+      "sha256": "c3d3a5d916fb4a34460ac6322833886d3144f105d9e76ee993760eea67258d6e",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/brand/identity-wordmark.svg",
+      "bytes": 718,
+      "sha256": "af2e248979218f0ff0a87db0b6fd592d86fb71a3db482671383f113a10b9e283",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/brand/site-logo-trim.png",
+      "bytes": 31545,
+      "sha256": "b03c1fc49724fd60b14c1f88ce0c7538f1488605c69ea6a7848e1ad4b1d94848",
+      "provenance": "legacy-brand-restored-by-user",
+      "rightsStatus": "use-requested-by-user-rights-not-verified"
+    },
+    {
+      "path": "assets/brand/site-symbol.png",
+      "bytes": 14983,
+      "sha256": "68662658603acc6a5683fcc94955da04c16f1807072ca298f7b59e4ba533b2d5",
+      "provenance": "legacy-brand-restored-by-user",
+      "rightsStatus": "use-requested-by-user-rights-not-verified"
+    },
+    {
+      "path": "assets/brand/social-energy.jpg",
+      "bytes": 218317,
+      "sha256": "1614cb864e7ed70455f4383e0ccb41cb3c9db0f385e6f24029de22b7066831f7",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/documents/certificate-01-thumb.webp",
+      "bytes": 58610,
+      "sha256": "219b0864b4b6f0a7a587e6ab5408fc065c7ea88e34703063f4402cb5d6f4a6f7",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-01.jpg",
+      "bytes": 42527,
+      "sha256": "160fc5e88bfb9012e3a2a74a639911a43a63f277faf892c383bb0f047605bef3",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "160fc5e88bfb9012e3a2a74a639911a43a63f277faf892c383bb0f047605bef3"
+    },
+    {
+      "path": "assets/documents/certificate-02-thumb.webp",
+      "bytes": 120178,
+      "sha256": "f55ae625b79b67ca8153274047889cd5e0e47357b9c86c376e8c9bfc247d9731",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-02.jpg",
+      "bytes": 68408,
+      "sha256": "4b75aa7961e51d14977b2c7c31b7e79d21bc19e4cbd2b954e9ba4267954ef34f",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "4b75aa7961e51d14977b2c7c31b7e79d21bc19e4cbd2b954e9ba4267954ef34f"
+    },
+    {
+      "path": "assets/documents/certificate-03-thumb.webp",
+      "bytes": 45836,
+      "sha256": "8d8c9c3d5bc697b07100bf34a701caf8c3329db86c484ab896683dec9db31882",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-03.jpg",
+      "bytes": 32045,
+      "sha256": "a61ce628ee98f5be623c8cf4d68ccee98bd7e8e16e790a231d526e63c0667126",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "a61ce628ee98f5be623c8cf4d68ccee98bd7e8e16e790a231d526e63c0667126"
+    },
+    {
+      "path": "assets/documents/certificate-04-thumb.webp",
+      "bytes": 108472,
+      "sha256": "2678da5b28cd6d0296b7479aa7f733efe26ab8086428d4b8b8e239c2e1ba9bbf",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-04.jpg",
+      "bytes": 65598,
+      "sha256": "989f8d190881a6cfcf87966ff6adc29ab562c96461bc1e203afac2d66ccf9f89",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "989f8d190881a6cfcf87966ff6adc29ab562c96461bc1e203afac2d66ccf9f89"
+    },
+    {
+      "path": "assets/documents/certificate-05-thumb.webp",
+      "bytes": 47370,
+      "sha256": "f45898d7b4ce81a5f20f66051995af1dcb1e38f1abc499c3433ebbc8c2c02705",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-05.jpg",
+      "bytes": 37285,
+      "sha256": "da7c991cc10764f0c5b48a7ae61211d618d2da1cccc54988c6e5af13807283f3",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "da7c991cc10764f0c5b48a7ae61211d618d2da1cccc54988c6e5af13807283f3"
+    },
+    {
+      "path": "assets/documents/certificate-06-thumb.webp",
+      "bytes": 30366,
+      "sha256": "21161c6df30f95938f409c9a3d9733c1ec1adf29217630c1f4b0eee239a9126c",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-06.jpg",
+      "bytes": 231444,
+      "sha256": "bb159b01b2b7d2dc87f69a58ed5907f7b47227a85300d7281a0918116fa5de84",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "bb159b01b2b7d2dc87f69a58ed5907f7b47227a85300d7281a0918116fa5de84"
+    },
+    {
+      "path": "assets/documents/certificate-07-thumb.webp",
+      "bytes": 113886,
+      "sha256": "ef0c3c314c07825410179c1662177336bca4bc124d6d4c0b3ca5fb2009b85cf0",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-07.png",
+      "bytes": 2184158,
+      "sha256": "c6cab4a3275eb35a1155c9e7c4643293aa28c36d9ec01e1152d245296438cd50",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "c6cab4a3275eb35a1155c9e7c4643293aa28c36d9ec01e1152d245296438cd50"
+    },
+    {
+      "path": "assets/documents/certificate-08-thumb.webp",
+      "bytes": 82080,
+      "sha256": "5b395999f7ec78bddea268fb438e406828ad83b165721dea43566b5d9b3391d7",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-08.png",
+      "bytes": 1954418,
+      "sha256": "8a55af80ec0f73411c9364a0e6ecef48520876c6947d439a25e0d4fb957e57a5",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "8a55af80ec0f73411c9364a0e6ecef48520876c6947d439a25e0d4fb957e57a5"
+    },
+    {
+      "path": "assets/documents/certificate-09-thumb.webp",
+      "bytes": 84410,
+      "sha256": "f1e36ef786ceac9adddbf441ea02882a7886b557c0542409667413f1464b3e80",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-09.png",
+      "bytes": 247478,
+      "sha256": "f422c9ebf8ba1e3cae6652d5db91e0157c4c567a9954a7346ed700fb4a603f34",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "f422c9ebf8ba1e3cae6652d5db91e0157c4c567a9954a7346ed700fb4a603f34"
+    },
+    {
+      "path": "assets/documents/certificate-10-thumb.webp",
+      "bytes": 54068,
+      "sha256": "f961ad27feefe56dc9a257e4713d3288476f9b6a85ae4d13f9008277fd00bf0b",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-10.jpg",
+      "bytes": 371220,
+      "sha256": "b436865063994ef1604c04773b1a68366f8c6fc38dfa6a0b2736b39f07822496",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "b436865063994ef1604c04773b1a68366f8c6fc38dfa6a0b2736b39f07822496"
+    },
+    {
+      "path": "assets/documents/certificate-11-thumb.webp",
+      "bytes": 66674,
+      "sha256": "9066fa23d19b8b99e6b1f84b708dac25626db864db0ec3798828c087a87c2f5b",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-11.jpg",
+      "bytes": 390160,
+      "sha256": "2d9126337485d6b79267ec58691d2683254b7499c4d8cddc9e0914536587d267",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "2d9126337485d6b79267ec58691d2683254b7499c4d8cddc9e0914536587d267"
+    },
+    {
+      "path": "assets/documents/certificate-12-thumb.webp",
+      "bytes": 76224,
+      "sha256": "4e776b94ee88b4f1488d9e0771216d77ebd72e3681f9ecfdbf717a1ec70cd28a",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-12.jpg",
+      "bytes": 418526,
+      "sha256": "9a3149249f5a58cc11a8bdd7971b36871ca24ce7bc0db9ca3178d9dbadef1ab0",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "9a3149249f5a58cc11a8bdd7971b36871ca24ce7bc0db9ca3178d9dbadef1ab0"
+    },
+    {
+      "path": "assets/documents/certificate-13-thumb.webp",
+      "bytes": 64802,
+      "sha256": "233b4800b89fcea5e217c870beab3a0a6e72f916aee12c1191c2f254f5394511",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/certificate-13.png",
+      "bytes": 1170766,
+      "sha256": "3923a8fa1e31f02e3eb74518565683af3a3fb0968acfc99b84a77246cce07a50",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "3923a8fa1e31f02e3eb74518565683af3a3fb0968acfc99b84a77246cce07a50"
+    },
+    {
+      "path": "assets/documents/review-01-thumb.webp",
+      "bytes": 177868,
+      "sha256": "a03e8231653f71af62e891da6133d1ed7cda47f11d79a3f04bb438dc6c84a1c6",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/review-01.png",
+      "bytes": 2695585,
+      "sha256": "29294b6deee0762af4a55b2309221d38b5625f144f1b1c6c4a93ca83827ee074",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "29294b6deee0762af4a55b2309221d38b5625f144f1b1c6c4a93ca83827ee074"
+    },
+    {
+      "path": "assets/documents/review-02-thumb.webp",
+      "bytes": 58358,
+      "sha256": "872351f1537e8e29107010b5fb59a1e5cbfe8168b09e4cf6c53ec502beaf0a59",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/review-02.png",
+      "bytes": 754844,
+      "sha256": "9f8860a12234fe3fe2e0bbca2d875588c38ef98f54b40478ad7fb3949ac19fea",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "9f8860a12234fe3fe2e0bbca2d875588c38ef98f54b40478ad7fb3949ac19fea"
+    },
+    {
+      "path": "assets/documents/review-03-thumb.webp",
+      "bytes": 50344,
+      "sha256": "ea26eae8f49ddb69259c0d8bf1a79b1ba22da582f8cbf11f1b0040c2fa6f8cdb",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/review-03.png",
+      "bytes": 478131,
+      "sha256": "088404ae976798a5112b213cd8e65bbaaac58cf11ae105a3ae2ca4e5612c15f1",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "088404ae976798a5112b213cd8e65bbaaac58cf11ae105a3ae2ca4e5612c15f1"
+    },
+    {
+      "path": "assets/documents/review-04-thumb.webp",
+      "bytes": 77006,
+      "sha256": "cd15113af1f86d40bfef6eb709d51755b52a01a4a9143681d34c549813f383e4",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/review-04.png",
+      "bytes": 529971,
+      "sha256": "3c0e3249e2834c0ecef67ce9982d49ad1958b1afecb294f1246c67003ad804cf",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "3c0e3249e2834c0ecef67ce9982d49ad1958b1afecb294f1246c67003ad804cf"
+    },
+    {
+      "path": "assets/documents/review-05-thumb.webp",
+      "bytes": 44828,
+      "sha256": "1261cd1b83977157fc4bed8ecfa9f05e8aa8921466f90f8e34b502d7dc372daf",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/review-05.png",
+      "bytes": 133562,
+      "sha256": "54e05b280327b638e030b9e2efa20c58fdef89da2f471c86d315bfa6210e127e",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "54e05b280327b638e030b9e2efa20c58fdef89da2f471c86d315bfa6210e127e"
+    },
+    {
+      "path": "assets/documents/review-06-thumb.webp",
+      "bytes": 53566,
+      "sha256": "4c3a27b9d9add51f13d958ee08500117cc873d1b1a58df2c175cc9916a23463f",
+      "provenance": "preview-of-company-scan",
+      "rightsStatus": "ownership-confirmed-by-user"
+    },
+    {
+      "path": "assets/documents/review-06.png",
+      "bytes": 616427,
+      "sha256": "22e921e4aa948386b32aecc73a305158769bbd84b30b0d325925e8860b32cdf3",
+      "provenance": "company-owned-scan",
+      "rightsStatus": "ownership-confirmed-by-user",
+      "originalSha256": "22e921e4aa948386b32aecc73a305158769bbd84b30b0d325925e8860b32cdf3"
+    },
+    {
+      "path": "assets/icons/automation.svg",
+      "bytes": 359,
+      "sha256": "c552fabb6cd9b7fcc44e1aa838bbcb7ba690f807d2ed2bcf8e7ab6bb5399b7fd",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/icons/commissioning.svg",
+      "bytes": 309,
+      "sha256": "ad0a5bdc83ac112516c72ff51efcb890be3f9b3914fcc12f4bc6b7e7e52fcd0a",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/icons/documentation.svg",
+      "bytes": 281,
+      "sha256": "5a5e2e1c523c867b0838e7920411d41431603b217e037e5777a115a1aed81d64",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/icons/installation.svg",
+      "bytes": 313,
+      "sha256": "4902cbd3cd095009880a9b68353c7161a870978c0e0c5ba14e80ee203415f37c",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/icons/projects.svg",
+      "bytes": 319,
+      "sha256": "4d55ab19d706d7c88f001bd7be241a6ebf6028ec45ff77ffa1730063c0c99d19",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/icons/protection.svg",
+      "bytes": 297,
+      "sha256": "e1791da4a578ef6a05e4872bdb5ccfe43895ba751b79b02924027d26ee6f6be4",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/energy-1536.webp",
+      "bytes": 306016,
+      "sha256": "4f6c7506aabcf4a2a483088ee6d7850c8babef185d6d3ecc3ac9147007af255f",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/energy-480.webp",
+      "bytes": 36896,
+      "sha256": "bcdcbf49f2f018d9c4d8ff55d3ef502415fd851e782d31b4cbd8dd116db4a93f",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/energy-960.webp",
+      "bytes": 133238,
+      "sha256": "0881b01564b99515823f3a49c318d200d87aa1880bc155367de88877c61bc576",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/geography-diagram.svg",
+      "bytes": 3452,
+      "sha256": "927c2fc0d0bf07fa436c6055e7aa61ea916fd6e2133b7d40f77ce9e16e617f47",
+      "provenance": "original-code-authored-vector",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/hero-substation.webp",
+      "bytes": 272678,
+      "sha256": "35347e59a6589298aeb56e8f27ef11642a0cf960c3fe3e5e89e35ebc2631a517",
+      "provenance": "legacy-image-restored-by-user",
+      "rightsStatus": "use-requested-by-user-rights-not-verified"
+    },
+    {
+      "path": "assets/images/industry-1536.webp",
+      "bytes": 394906,
+      "sha256": "649502d9b149aa638dfb415a7629416ba914327bff152a00955cf3989d088dce",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/industry-480.webp",
+      "bytes": 47074,
+      "sha256": "deec2779f88cd88ea2e98779c917608fad9b7484ef52e904a86d75c729ef69d5",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/industry-960.webp",
+      "bytes": 172750,
+      "sha256": "f16dea5de558b1782b41569a595bf0819a2b3ae846e075715e3ea2680de6376a",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/infrastructure-1536.webp",
+      "bytes": 340362,
+      "sha256": "7d0229fc6a2afdbb3fb59e4320f1673bb3c66fea9982ca31d38587b956c890a7",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/infrastructure-480.webp",
+      "bytes": 46064,
+      "sha256": "a0824649d3e8222cbe431ecceea2fb70c4ef54f71bc86021ac8c8f2d808dea7a",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/infrastructure-960.webp",
+      "bytes": 162440,
+      "sha256": "f4ffb646511fbd5c23b7b95923bb111297aefb24ce0740f7570e8f26fcc8aa65",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/oilgas-1536.webp",
+      "bytes": 383538,
+      "sha256": "4c43f50eeb931471d93f902f53a18823bf3b68e636eaf4b7e9cfd53c3a43811c",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/oilgas-480.webp",
+      "bytes": 39736,
+      "sha256": "0cbcdd01f5956f80a50e26206e7de10b5c3abe03c4d9bfac582e79429e01264e",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/oilgas-960.webp",
+      "bytes": 161750,
+      "sha256": "72e86bda81fff622089d06cd2cb77752a848e613d8f4823742b17a7eee696d7e",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/relay-1536.webp",
+      "bytes": 160922,
+      "sha256": "bc71fbc3653704b5166d76285e3de29e087f9cdc6c4006f5faac97cbe2790258",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/relay-480.webp",
+      "bytes": 29068,
+      "sha256": "b23557c689c489bbeb2a76f65f0be595b05f5730e49c5de86763e40f8773a58c",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/images/relay-960.webp",
+      "bytes": 85174,
+      "sha256": "351f5f223b1d5cbedbfeae7b65ed077d1906c1c677d78759f79902a23bed0e09",
+      "provenance": "generated-from-text",
+      "rightsStatus": "newly-created-no-third-party-reference"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "cli": {"analytics": false},
+  "projects": {
+    "reltech": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "rt",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/reltech",
+            "browser": "src/main.ts",
+            "index": "src/index.html",
+            "tsConfig": "tsconfig.app.json",
+            "assets": [{"glob": "**/*", "input": "public"}],
+            "styles": ["src/styles.css", "src/brand.css"]
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "all",
+              "budgets": [
+                {"type": "initial", "maximumWarning": "600kB", "maximumError": "1MB"},
+                {"type": "anyComponentStyle", "maximumWarning": "30kB", "maximumError": "50kB"}
+              ]
+            },
+            "development": {"optimization": false, "sourceMap": true}
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {"production": {"buildTarget": "reltech:build:production"}, "development": {"buildTarget": "reltech:build:development"}},
+          "defaultConfiguration": "development"
+        }
+      }
+    }
+  }
+}

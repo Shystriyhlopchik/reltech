@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/images/energy-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 36896,
+    "sha256": "bcdcbf49f2f018d9c4d8ff55d3ef502415fd851e782d31b4cbd8dd116db4a93f",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/energy.png"
+  },
+  {
+    "path": "assets/images/energy-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 133238,
+    "sha256": "0881b01564b99515823f3a49c318d200d87aa1880bc155367de88877c61bc576",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/energy.png"
+  },
+  {
+    "path": "assets/images/energy-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 306016,
+    "sha256": "4f6c7506aabcf4a2a483088ee6d7850c8babef185d6d3ecc3ac9147007af255f",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/energy.png"
+  },
+  {
+    "path": "assets/brand/social-energy.jpg",
+    "width": 1200,
+    "height": 630,
+    "bytes": 218317,
+    "sha256": "1614cb864e7ed70455f4383e0ccb41cb3c9db0f385e6f24029de22b7066831f7",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/energy.png"
+  },
+  {
+    "path": "assets/images/relay-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 29068,
+    "sha256": "b23557c689c489bbeb2a76f65f0be595b05f5730e49c5de86763e40f8773a58c",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/relay.png"
+  },
+  {
+    "path": "assets/images/relay-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 85174,
+    "sha256": "351f5f223b1d5cbedbfeae7b65ed077d1906c1c677d78759f79902a23bed0e09",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/relay.png"
+  },
+  {
+    "path": "assets/images/relay-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 160922,
+    "sha256": "bc71fbc3653704b5166d76285e3de29e087f9cdc6c4006f5faac97cbe2790258",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/relay.png"
+  },
+  {
+    "path": "assets/images/oilgas-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 39736,
+    "sha256": "0cbcdd01f5956f80a50e26206e7de10b5c3abe03c4d9bfac582e79429e01264e",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/oilgas.png"
+  },
+  {
+    "path": "assets/images/oilgas-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 161750,
+    "sha256": "72e86bda81fff622089d06cd2cb77752a848e613d8f4823742b17a7eee696d7e",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/oilgas.png"
+  },
+  {
+    "path": "assets/images/oilgas-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 383538,
+    "sha256": "4c43f50eeb931471d93f902f53a18823bf3b68e636eaf4b7e9cfd53c3a43811c",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/oilgas.png"
+  },
+  {
+    "path": "assets/images/industry-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 47074,
+    "sha256": "deec2779f88cd88ea2e98779c917608fad9b7484ef52e904a86d75c729ef69d5",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/industry.png"
+  },
+  {
+    "path": "assets/images/industry-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 172750,
+    "sha256": "f16dea5de558b1782b41569a595bf0819a2b3ae846e075715e3ea2680de6376a",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/industry.png"
+  },
+  {
+    "path": "assets/images/industry-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 394906,
+    "sha256": "649502d9b149aa638dfb415a7629416ba914327bff152a00955cf3989d088dce",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/industry.png"
+  },
+  {
+    "path": "assets/images/infrastructure-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 46064,
+    "sha256": "a0824649d3e8222cbe431ecceea2fb70c4ef54f71bc86021ac8c8f2d808dea7a",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/infrastructure.png"
+  },
+  {
+    "path": "assets/images/infrastructure-960.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 162440,
+    "sha256": "f4ffb646511fbd5c23b7b95923bb111297aefb24ce0740f7570e8f26fcc8aa65",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/infrastructure.png"
+  },
+  {
+    "path": "assets/images/infrastructure-1536.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 340362,
+    "sha256": "7d0229fc6a2afdbb3fb59e4320f1673bb3c66fea9982ca31d38587b956c890a7",
+    "provenance": "generated-from-text",
+    "source": "source-artwork/generated/infrastructure.png"
+  }
+]
