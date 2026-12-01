@@ -89,7 +89,7 @@ await removeStaleAssets(path.join(out, 'assets'));
 for (const item of result.output) {
   await writeFile(path.join(out, item.fileName), item.type === 'chunk' ? item.code : item.source);
 }
-const css = await Promise.all(['styles.css', 'brand.css']
+const css = await Promise.all(['styles.css', 'brand.css', 'geography.css']
   .map(name => readFile(path.join(root, 'src', name), 'utf8')));
 const minified = await transform(css.join('\n'), {loader: 'css', minify: true});
 await writeFile(path.join(out, 'styles.css'), minified.code);

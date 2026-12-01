@@ -199,7 +199,18 @@
 .project-meta, .catalog-card .project-meta { font-size: .83rem; }
 .project-card > p, .catalog-card > p { font-size: .9rem; }
 .project-card h3 { font-weight: 700; }
+.project-card, .catalog-card { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; }
 .featured-projects .project-image { border-radius: 0; }
+.project-voltage { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px; margin: 14px 0 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.project-voltage > span { font-size: 11px; color: var(--steel); }
+.project-voltage > strong { font-size: 15px; line-height: 1.4; font-weight: 700; color: var(--action); white-space: nowrap; }
+.catalog-card .project-voltage { flex-direction: column; gap: 4px; margin: 12px 0 10px; padding-top: 10px; }
+.catalog-card .project-voltage > span { font-size: 10px; }
+.catalog-card .project-voltage > strong { font-size: 13px; }
+.project-technical { display: flex; flex-wrap: wrap; gap: 20px 36px; margin: 24px 0 18px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.project-technical dt { color: var(--steel); font-size: 12px; margin-bottom: 6px; }
+.project-technical dd { margin: 0; color: var(--action); font-size: 20px; font-weight: 700; }
+.project-detail-copy > .project-voltage-note { color: var(--steel); font-size: 12px; line-height: 1.6; margin-bottom: 20px; }
 .contact-section { background: #14283a; }
 .site-footer { background: #0e2133; }
 .footer-brand { background: white; padding: 10px 14px; }
@@ -287,6 +298,28 @@
   .image-caption { left: 8px; bottom: 8px; padding: 4px 6px; font-size: 9px; }
   .catalog-card .image-caption { font-size: 8px; max-width: calc(100% - 48px); }
 }
+
+/* Updated company details and full legal name. */
+.company-details { grid-template-columns: minmax(0, 1fr); }
+.company-details > div { max-width: 480px; }
+.footer-top { gap: 24px; }
+.footer-brand { flex-shrink: 0; }
+.footer-top .footer-company-name { flex: 1; min-width: 0; max-width: none; margin: 0; font-size: clamp(12px, 1vw, 14px); line-height: 1.65; }
+.footer-top .back-top { flex-shrink: 0; }
+@media (min-width: 1200px) {
+  .footer-top .footer-company-name { white-space: nowrap; }
+}
+@media (max-width: 760px) {
+  .footer-top .footer-company-name { flex-basis: 100%; font-size: 13px; }
+}
+
+/* Required agreement beside the contact form. */
+.contact-consent { display: grid; grid-template-columns: 20px minmax(0, 1fr); align-items: start; gap: 12px; margin: 0 0 24px; }
+.contact-form #contact-consent { width: 20px; height: 20px; margin: 3px 0 0; padding: 0; accent-color: #b7e5ca; cursor: pointer; }
+.contact-form .contact-consent label { margin: 0; min-height: 28px; font-size: 14px; line-height: 1.8; color: #eef5ff; cursor: pointer; }
+.contact-consent a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.contact-consent a:hover { color: white; }
+.contact-consent input:focus-visible, .contact-consent a:focus-visible { outline: 2px solid #b7e5ca; outline-offset: 5px; }
 
 /* Oscillogram: a single protection event, with a quiet completed state. */
 .energy-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(30px, 5vw, 72px); }

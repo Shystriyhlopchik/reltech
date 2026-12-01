@@ -16,6 +16,15 @@ assert.equal((html.match(/data-project-details=/g)||[]).length,26);
 assert.equal((html.match(/data-document-group="certificates"/g)||[]).length,13);
 assert.equal((html.match(/data-document-group="reviews"/g)||[]).length,6);
 for(const project of data.projects)for(const paragraph of project.paragraphs)assert.ok(html.includes(escape(paragraph)),`Missing original project paragraph: ${project.id}`);
+for(const project of data.projects){
+ assert.ok(typeof project.voltageClass==='string' && project.voltageClass.trim(),`Missing voltage class: ${project.id}`);
+ const article=html.match(new RegExp(`<article data-project-details="${project.id}">[\\s\\S]*?</article>`))?.[0];
+ assert.ok(article?.includes('Класс напряжения') && article.includes(escape(project.voltageClass)+' кВ'),`Missing voltage in project details: ${project.id}`);
+}
+for(const match of html.matchAll(/<button[^>]*data-project="(\d+)"[^>]*>[\s\S]*?<\/button>/g)){
+ const project=data.projects.find(project=>String(project.id)===match[1]);
+ assert.ok(match[0].includes('Класс напряжения') && match[0].includes(escape(project.voltageClass)+' кВ'),`Missing voltage in project card: ${match[1]}`);
+}
 for(const service of data.services)assert.ok(html.includes(escape(service)),`Missing service: ${service}`);
 for(const item of data.keyObjects)assert.ok(html.includes(escape(item)),`Missing key object: ${item}`);
 const assets=new Set([...html.matchAll(/(?:src|data-original)="(assets\/[^"?#]+)"/g)].map(m=>m[1]));
@@ -27,4 +36,4 @@ for(const file of ['news','objects','services','sertificate','rews','contacts'])
 assert.ok(!/\{\{[A-Z_]+\}\}/.test(html),'Unresolved placeholders');
 assert.ok(!/<script[\s>]/i.test(html),'Unexpected script in content');
 assert.ok(html.includes('Работали в составе'),'Original team attribution missing');
-console.log(`PASS: all 7 sections, 25 services, 26 complete project descriptions, 13 documents, 6 reviews, ${assets.size} assets, legacy links and unique IDs.`);
+console.log(`PASS: all 7 sections, 25 services, 26 complete project descriptions with voltage classes in every view, 13 documents, 6 reviews, ${assets.size} assets, legacy links and unique IDs.`);

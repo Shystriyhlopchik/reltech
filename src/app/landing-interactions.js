@@ -1,4 +1,5 @@
 import { createEnergyScene } from './energy-scene.js';
+import { createGeographyMap } from './geography-map.js';
 
 /** Shared progressive interactions for the Angular view and the dependency-free preview. */
 export function mountLanding(root) {
@@ -92,7 +93,10 @@ export function mountLanding(root) {
     }
   }
 
-  const motionScenes = all('[data-energy-canvas]').map(createEnergyScene);
+  const motionScenes = [
+    ...all('[data-energy-canvas]').map(createEnergyScene),
+    ...all('[data-geography-map]').map(createGeographyMap)
+  ];
   const updateMotion = () => {
     document.body.classList.toggle('motion-paused', motionPaused);
     motionButton.setAttribute('aria-pressed', String(motionPaused));
@@ -136,12 +140,6 @@ export function mountLanding(root) {
       showDocument();
       openDialog(documentDialog, button);
     }
-    if (button.hasAttribute('data-geography')) {
-      activeDocuments = [{original: 'assets/images/geography-diagram.svg', title: 'География опыта команды — условная схема'}];
-      activeIndex = 0;
-      showDocument();
-      openDialog(documentDialog, button);
-    }
     if (button.id === 'document-previous') stepDocument(-1);
     if (button.id === 'document-next') stepDocument(1);
     if (button.hasAttribute('data-rail')) {
@@ -175,6 +173,11 @@ export function mountLanding(root) {
     if (!message) {
       find('#contact-message').setCustomValidity('Пожалуйста, кратко опишите вашу задачу.');
       find('#contact-message').reportValidity();
+      return;
+    }
+    const consent = find('#contact-consent');
+    if (!consent.checked) {
+      consent.reportValidity();
       return;
     }
     const subject = 'Обсуждение проекта — РелТех';

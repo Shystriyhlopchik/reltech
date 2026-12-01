@@ -18,7 +18,7 @@
             "index": "src/index.html",
             "tsConfig": "tsconfig.app.json",
             "assets": [{"glob": "**/*", "input": "public"}],
-            "styles": ["src/styles.css", "src/brand.css"]
+            "styles": ["src/styles.css", "src/brand.css", "src/geography.css"]
           },
           "configurations": {
             "production": {
