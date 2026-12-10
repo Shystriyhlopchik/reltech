@@ -182,7 +182,8 @@ export function mountLanding(root) {
     }
     const subject = 'Обсуждение проекта — РелТех';
     const body = `${name ? `Имя / компания: ${name}\r\n\r\n` : ''}${message}`;
-    window.location.href = `mailto:sale@npp-reltech.ru?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const recipient = find('.contact-email').getAttribute('href');
+    window.location.href = `${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
   on(find('#contact-message'), 'input', event => event.target.setCustomValidity(''));
   const initialSection = document.getElementById(window.location.hash.slice(1));

@@ -174,7 +174,7 @@
 .motion-paused .hero-image { animation: none; }
 .motion-paused .trace-pulse { animation: none; opacity: 0; }
 
-.button:not(.button-white), .project-filters button[aria-pressed=true] { background: var(--action); }
+.button:not(.button-white) { background: var(--action); }
 .text-link:not(.light), .underlined-link:not(.light) { color: var(--action); }
 .section-label > span:first-child { color: var(--action); font-weight: 750; }
 .section-label > span:first-child::before {
@@ -311,6 +311,7 @@
 }
 @media (max-width: 760px) {
   .footer-top .footer-company-name { flex-basis: 100%; font-size: 13px; }
+  .contact-section .section-label > .technical { display: block; font-size: 10px; }
 }
 
 /* Required agreement beside the contact form. */

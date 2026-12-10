@@ -37,5 +37,5 @@ for(const project of data.projects){
 }
 const html=fs.readFileSync(path.join(root,'src/app/landing.generated.html'),'utf8');
 assert.ok(!html.includes('фотография из портфолио'));
-assert.equal((html.match(/class="project-illustration-note"/g)||[]).length,26);
-console.log(`PASS: ${manifest.assets.length} registered visual assets, 19 unchanged original scans, 26 labelled project illustrations, no excluded legacy graphics${process.argv.includes('--dist')?' in public or dist':''}.`);
+assert.equal((html.match(/class="project-illustration-note"/g)||[]).length,data.projects.length);
+console.log(`PASS: ${manifest.assets.length} registered visual assets, 19 unchanged original scans, ${data.projects.length} labelled project illustrations, no excluded legacy graphics${process.argv.includes('--dist')?' in public or dist':''}.`);
