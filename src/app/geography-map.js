@@ -19,6 +19,14 @@ export function createGeographyMap(scene) {
     target.addEventListener(event, callback);
     cleanups.push(() => target.removeEventListener(event, callback));
   };
+  // Dense geographic points become a visual overview on phones; the labelled
+  // region picker remains the single, comfortably sized control for every region.
+  const phoneLayout = window.matchMedia('(max-width: 520px)');
+  const updateMapInteraction = () => {
+    for (const marker of markers) marker.inert = phoneLayout.matches;
+  };
+  on(phoneLayout, 'change', updateMapInteraction);
+  updateMapInteraction();
   const matchingProjects = panel => [...panel.querySelectorAll('[data-geo-category]')]
     .filter(project => category === 'Все' || project.dataset.geoCategory === category);
   const eligibleRegions = () => markers.filter(marker => !marker.disabled).map(marker => marker.dataset.geoRegion);
@@ -142,6 +150,7 @@ export function createGeographyMap(scene) {
       clearTimeout(timer);
       observer?.disconnect();
       cleanups.forEach(cleanup => cleanup());
+      for (const marker of markers) marker.inert = false;
     }
   };
 }
