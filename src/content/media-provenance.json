@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-11-21",
-  "basis": "User confirmed ownership of document scans only; other legacy graphics have no permission. Subsequently, user explicitly requested restoration of the previous company logo and the hero-substation image; logo, site symbol and hero image restored as exceptions without asserting verified rights.",
+  "updated": "2026-12-10",
+  "basis": "User confirmed ownership of document scans only; other legacy graphics have no permission. Subsequently, user explicitly requested restoration of the previous company logo and the hero-substation image; logo, site symbol and hero image restored as exceptions without asserting verified rights. User supplied Arman_Studio_Logo_Kit.zip and requested its studio logo in the footer.",
   "limitations": "Generation and geometric drawing do not constitute legal clearance or a trademark search. No guarantee of absence of third-party claims.",
   "generation": {
     "tool": "built-in image_gen",
@@ -821,6 +821,15 @@
       "sha256": "351f5f223b1d5cbedbfeae7b65ed077d1906c1c677d78759f79902a23bed0e09",
       "provenance": "generated-from-text",
       "rightsStatus": "newly-created-no-third-party-reference"
+    },
+    {
+      "path": "assets/brand/arman-studio-horizontal-reverse.svg",
+      "bytes": 8062,
+      "sha256": "16f60e5c4e81584fb3b89fb0444aca8b8ee38a15e728c578ce93158a4dcfc6e6",
+      "provenance": "user-supplied-brand-asset",
+      "rightsStatus": "provided-by-user-use-requested",
+      "sourceArchive": "Arman_Studio_Logo_Kit.zip",
+      "sourceEntry": "Arman_Studio_Logo_Kit/01_SVG/arman-horizontal-reverse.svg"
     }
   ]
 }

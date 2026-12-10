@@ -94,6 +94,7 @@
 .geo-project-voltage > b { color: #b6f3e7; font-weight: 600; font-size: 12px; line-height: 1.4; white-space: nowrap; }
 .geo-project-city { display: flex; justify-content: space-between; align-items: center; color: #a7c3d6; font-size: 10px; }
 .geo-project-city > span { font-size: 17px; color: #91d6d3; }
+.geo-project-city > .geo-project-more { font-size: 10px; text-decoration: underline; text-underline-offset: 3px; }
 .geo-navigation { display: flex; justify-content: space-between; gap: 8px; margin-top: auto; padding: 20px 0; }
 .geo-navigation button { background: transparent; color: #c8dfe9; min-height: 40px; min-width: 40px; border: 1px solid #93c1d52b; font-size: 19px; }
 .geo-navigation button:hover { background: #93c1d512; border-color: #93c1d56b; }

@@ -306,12 +306,64 @@
 .footer-brand { flex-shrink: 0; }
 .footer-top .footer-company-name { flex: 1; min-width: 0; max-width: none; margin: 0; font-size: clamp(12px, 1vw, 14px); line-height: 1.65; }
 .footer-top .back-top { flex-shrink: 0; }
+.footer-credit-row .studio-credit { flex: 0 0 auto; }
+.footer-credit-row .studio-credit > img { display: block; width: 180px; height: auto; flex: 0 0 auto; }
 @media (min-width: 1200px) {
   .footer-top .footer-company-name { white-space: nowrap; }
 }
 @media (max-width: 760px) {
   .footer-top .footer-company-name { flex-basis: 100%; font-size: 13px; }
+  .footer-credit-row .studio-credit > img { width: 145px; }
   .contact-section .section-label > .technical { display: block; font-size: 10px; }
+}
+
+/* Action cues: meaningful icons, quiet text links and explicit disclosure states. */
+.action-icon { display: inline-block; flex: 0 0 20px; width: 20px; height: 20px; vertical-align: middle; }
+.text-link, .underlined-link { gap: 10px; border-bottom: 1px solid currentColor; padding-bottom: 5px; transition: color .18s, border-color .18s; }
+.text-link:hover, .underlined-link:hover { color: #236d42; border-color: currentColor; }
+.text-link.light:hover, .underlined-link.light:hover { color: #b7e5ca; }
+.contact-form .button { gap: 12px; }
+.back-top { text-decoration: underline; text-underline-offset: 6px; }
+.disclosure-toggle { position: relative; display: inline-block; flex: 0 0 36px; width: 36px; height: 36px; margin-left: auto; border: 1px solid var(--line); border-radius: 4px; color: var(--action); }
+.disclosure-toggle::before, .disclosure-toggle::after { content: ''; position: absolute; top: 50%; left: 50%; width: 12px; height: 1.5px; background: currentColor; transform: translate(-50%, -50%); transition: opacity .18s; }
+.disclosure-toggle::after { transform: translate(-50%, -50%) rotate(90deg); }
+details[open] > summary .disclosure-toggle::after { opacity: 0; }
+.project-catalog > summary .disclosure-toggle { flex-basis: 40px; width: 40px; height: 40px; }
+.portfolio-context .disclosure-toggle { flex-basis: 32px; width: 32px; height: 32px; }
+.card-more { position: absolute; top: 50%; left: 50%; display: inline-flex; align-items: center; justify-content: center; width: max-content; max-width: calc(100% - 24px); padding: 10px 16px; border-radius: 4px; background: #14283af2; color: white; font-size: 13px; font-weight: 650; line-height: 1.4; opacity: 0; transform: translate(-50%, -35%); transition: opacity .18s, transform .18s; pointer-events: none; }
+:is(.project-card, .catalog-card, .article-card):is(:hover, :focus-visible) .card-more { opacity: 1; transform: translate(-50%, -50%); }
+.project-image .image-caption { max-width: calc(100% - 20px); }
+.document-zoom { width: 36px; height: 36px; border-radius: 4px; background: var(--navy); }
+@media (hover: none), (pointer: coarse) {
+  .card-more { opacity: 1; transform: translate(-50%, -50%); }
+  .document-zoom { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-more, .disclosure-toggle::after { transition: none; }
+}
+
+/* Catalog filters: readable selected state and stable touch targets. */
+.project-catalog .project-filters { gap: 8px; margin: 0 0 28px; padding: 0; border: 0; }
+.project-catalog .project-filters button {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: white;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition: background .15s, border-color .15s, color .15s;
+}
+.project-catalog .project-filters button:hover:not([aria-pressed=true]) { background: var(--ice); border-color: #9fb6cb; }
+.project-catalog .project-filters button[aria-pressed=true] { background: var(--navy); color: white; border-color: var(--navy); }
+.project-catalog .project-filters button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .project-catalog .project-filters { gap: 8px; margin-bottom: 24px; }
+  .project-catalog .project-filters button { padding: 10px 12px; }
 }
 
 /* Required agreement beside the contact form. */
