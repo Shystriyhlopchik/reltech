@@ -162,17 +162,17 @@
   width: min(1300px, calc(100% - clamp(40px, 10vw, 150px)));
   min-height: 105px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: center;
   gap: clamp(14px, 4vw, 64px);
   border: 0;
 }
 .hero-spec > .technical { color: #fff; font-size: clamp(24px, 2.5vw, 34px); }
 .hero-spec > span:last-child { color: #c6d9eb; font-size: .83rem; max-width: none; }
-.motion-toggle { justify-self: end; color: #dbe8f5; padding: 9px 13px; }
-.motion-toggle:hover { background: #ffffff18; }
-.motion-paused .hero-image { animation: none; }
-.motion-paused .trace-pulse { animation: none; opacity: 0; }
+
+
+.reduced-motion .hero-image { animation: none; }
+.reduced-motion .trace-pulse { animation: none; opacity: 0; }
 
 .button:not(.button-white) { background: var(--action); }
 .text-link:not(.light), .underlined-link:not(.light) { color: var(--action); }
@@ -247,10 +247,10 @@
   .hero-description { margin-bottom: 24px; }
   .hero-actions .text-link { font-size: .88rem; }
   .hero-actions .button { padding-inline: 16px; }
-  .hero-bottom { min-height: 80px; gap: 12px; grid-template-columns: repeat(2, minmax(0,1fr)) auto; }
+  .hero-bottom { min-height: 80px; gap: 12px; grid-template-columns: repeat(2, minmax(0,1fr)); }
   .hero-spec-wide { display: none; }
   .hero-spec > span:last-child { font-size: .76rem; }
-  .motion-toggle { width: 40px; min-height: 40px; padding: 7px; }
+  
   .section-heading > p, .section-heading > div, .about-copy > p:not(.lead) { font-size: 1rem; }
 }
 
@@ -374,7 +374,7 @@ details[open] > summary .disclosure-toggle::after { opacity: 0; }
 .contact-consent a:hover { color: white; }
 .contact-consent input:focus-visible, .contact-consent a:focus-visible { outline: 2px solid #b7e5ca; outline-offset: 5px; }
 
-/* Oscillogram: a single protection event, with a quiet completed state. */
+/* Oscillogram: recurring protection events with a short completed-state hold. */
 .energy-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(30px, 5vw, 72px); }
 .energy-waveform { min-width: 0; min-height: 0; background: none; }
 .energy-wave-header { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; margin-bottom: 18px; }

@@ -7,6 +7,7 @@ export function createEnergyScene(canvas) {
   const status = scene.querySelector('[data-energy-status]');
   const steps = [...scene.querySelectorAll('[data-energy-step]')];
   const duration = 7800;
+  const cycleDuration = duration + 2200;
   const faultAt = .37;
   const tripAt = .7;
   let width = 1, height = 1, frame = 0, last = null, elapsed = 0;
@@ -112,15 +113,17 @@ export function createEnergyScene(canvas) {
   function tick(time) {
     frame = 0;
     if (destroyed || paused || !visible || document.hidden) return;
-    if (last !== null) elapsed = Math.min(duration, elapsed + Math.min(time - last, 80));
+    const previousElapsed = elapsed;
+    if (last !== null) elapsed = (elapsed + Math.min(time - last, 80)) % cycleDuration;
     last = time;
-    draw();
-    if (elapsed < duration) frame = requestAnimationFrame(tick);
+    // Keep the completed event briefly, then repeat without repainting the hold.
+    if (previousElapsed < duration || elapsed < duration) draw();
+    frame = requestAnimationFrame(tick);
   }
   function update() {
     cancelAnimationFrame(frame);frame = 0;last = null;
     draw();
-    if (!destroyed && initialized && !paused && visible && !document.hidden && elapsed < duration) frame = requestAnimationFrame(tick);
+    if (!destroyed && initialized && !paused && visible && !document.hidden) frame = requestAnimationFrame(tick);
   }
   function resize() {
     const rect = canvas.getBoundingClientRect();

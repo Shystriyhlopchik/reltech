@@ -16,9 +16,6 @@ export function mountLanding(root) {
   const menuButton = find('#menu-toggle');
   const projectDialog = find('#project-dialog');
   const documentDialog = find('#document-dialog');
-  const motionButton = find('#motion-toggle');
-  let motionPaused = reducedMotion.matches;
-  let motionExplicit = false;
   let activeDocuments = [];
   let activeIndex = 0;
   let returnFocus = null;
@@ -98,16 +95,10 @@ export function mountLanding(root) {
     ...all('[data-geography-map]').map(createGeographyMap)
   ];
   const updateMotion = () => {
-    document.body.classList.toggle('motion-paused', motionPaused);
-    motionButton.setAttribute('aria-pressed', String(motionPaused));
-    motionButton.setAttribute('aria-label', motionPaused ? 'Включить анимации' : 'Приостановить анимации');
-    motionButton.querySelector('.pause-icon').textContent = motionPaused ? '▷' : 'Ⅱ';
-    motionButton.querySelector('.motion-label').textContent = motionPaused ? 'Анимация выключена' : 'Анимация';
-    for (const scene of motionScenes) scene.setPaused(motionPaused);
+    document.body.classList.toggle('reduced-motion', reducedMotion.matches);
+    for (const scene of motionScenes) scene.setPaused(reducedMotion.matches);
   };
-  on(reducedMotion, 'change', event => {
-    if (!motionExplicit) { motionPaused = event.matches; updateMotion(); }
-  });
+  on(reducedMotion, 'change', updateMotion);
   updateMotion();
 
   on(root, 'click', event => {
@@ -120,7 +111,6 @@ export function mountLanding(root) {
       header.classList.toggle('menu-open', !menu.hidden);
       lockScroll();
     }
-    if (button === motionButton) { motionExplicit = true; motionPaused = !motionPaused; updateMotion(); }
     if (button.hasAttribute('data-close-dialog')) button.closest('dialog').close();
     if (button.hasAttribute('data-article-contact')) projectDialog.close();
     if (button.tagName === 'A' && button.getAttribute('href')?.startsWith('#')) closeMenu();
@@ -144,7 +134,7 @@ export function mountLanding(root) {
     if (button.id === 'document-next') stepDocument(1);
     if (button.hasAttribute('data-rail')) {
       const rail = document.getElementById(button.dataset.rail);
-      rail?.scrollBy({left: Number(button.dataset.direction) * rail.clientWidth * .8, behavior: motionPaused || reducedMotion.matches ? 'instant' : 'smooth'});
+      rail?.scrollBy({left: Number(button.dataset.direction) * rail.clientWidth * .8, behavior: reducedMotion.matches ? 'instant' : 'smooth'});
     }
     if (button.hasAttribute('data-project-filter')) {
       const filter = button.dataset.projectFilter;
@@ -198,6 +188,6 @@ export function mountLanding(root) {
     revealObserver?.disconnect();
     motionScenes.forEach(scene => scene.destroy());
     document.body.style.overflow = '';
-    document.body.classList.remove('motion-paused');
+    document.body.classList.remove('reduced-motion');
   };
 }
