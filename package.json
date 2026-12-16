@@ -11,11 +11,13 @@
     "start": "ng serve --host 127.0.0.1 --port 4301",
     "prebuild": "node scripts/generate-content.mjs && node scripts/verify-media.mjs",
     "build": "ng build --configuration production",
+    "postbuild": "node scripts/finalize-seo.mjs && node scripts/verify-seo.mjs",
     "build:portable": "node scripts/build-portable.mjs",
     "preview": "node scripts/serve.mjs",
     "check": "node scripts/generate-content.mjs && tsc --noEmit -p tsconfig.app.json && node scripts/verify-geography.mjs",
     "verify:content": "node scripts/verify-content.mjs",
-    "verify:media": "node scripts/verify-media.mjs"
+    "verify:media": "node scripts/verify-media.mjs",
+    "verify:seo": "node scripts/verify-seo.mjs"
   },
   "dependencies": {
     "@angular/common": "22.0.6",
@@ -31,6 +33,7 @@
     "@angular/compiler-cli": "22.0.6",
     "@babel/core": "7.29.0",
     "esbuild": "0.28.1",
+    "parse5": "8.1.1",
     "rollup": "4.60.2",
     "typescript": "6.0.3"
   }

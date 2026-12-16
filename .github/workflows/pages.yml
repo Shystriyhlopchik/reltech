@@ -45,12 +45,17 @@ jobs:
         run: npm run build:portable
 
       - name: Verify publication assets
-        run: node scripts/verify-media.mjs --dist
+        run: |
+          node scripts/verify-media.mjs --dist
+          npm run verify:seo
 
       - name: Prepare Pages URLs
         env:
           PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
         run: node scripts/prepare-pages.mjs
+
+      - name: Verify prepared pages
+        run: npm run verify:seo
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4

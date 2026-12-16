@@ -13,10 +13,8 @@ export function preparePages(directory, siteAddress) {
   let html = fs.readFileSync(index, 'utf8');
   if (!/<base href="[^"]*">/.test(html)) throw new Error('Missing base href in built index.html.');
   html = html.replace(/<base href="[^"]*">/, `<base href="${basePath}">`);
-  html = html.replace(
-    /(<meta property="og:image" content=")[^"]*(")/,
-    `$1${new URL('assets/brand/social-energy.jpg', site).href}$2`
-  );
+  // Deployment base paths may differ from the primary SEO domain. Keep the
+  // canonical, sitemap and social image URLs on the configured primary domain.
   fs.writeFileSync(index, html);
   for (const name of ['news', 'objects', 'services', 'sertificate', 'rews', 'contacts']) {
     const file = path.join(directory, `${name}.html`);

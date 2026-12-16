@@ -23,9 +23,9 @@ for(const project of data.projects){
  assert.ok(article?.includes('Класс напряжения') && article.includes(escape(projectVoltage(project))),`Missing voltage in project details: ${project.id}`);
  if(project.voltageStatus==='unconfirmed') assert.ok(article.includes(escape(project.voltageNote)),`Missing explanation of uncertain voltage: ${project.id}`);
 }
-for(const match of html.matchAll(/<button[^>]*data-project="(\d+)"[^>]*>[\s\S]*?<\/button>/g)){
- const project=data.projects.find(project=>String(project.id)===match[1]);
- assert.ok(match[0].includes('Класс напряжения') && match[0].includes(escape(projectVoltage(project))),`Missing voltage in project card: ${match[1]}`);
+for(const match of html.matchAll(/<(button|a)[^>]*data-project="(\d+)"[^>]*>[\s\S]*?<\/\1>/g)){
+ const project=data.projects.find(project=>String(project.id)===match[2]);
+ assert.ok(match[0].includes('Класс напряжения') && match[0].includes(escape(projectVoltage(project))),`Missing voltage in project card: ${match[2]}`);
 }
 for(const service of data.services)assert.ok(html.includes(escape(service)),`Missing service: ${service}`);
 for(const item of data.keyObjects)assert.ok(html.includes(escape(item)),`Missing key object: ${item}`);

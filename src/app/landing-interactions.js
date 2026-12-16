@@ -115,10 +115,13 @@ export function mountLanding(root) {
     if (button.hasAttribute('data-article-contact')) projectDialog.close();
     if (button.tagName === 'A' && button.getAttribute('href')?.startsWith('#')) closeMenu();
     if (button.hasAttribute('data-project') || button.hasAttribute('data-article')) {
+      // Real URLs remain usable without JS and for opening a page in a new tab.
+      if (button.tagName === 'A' && (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0)) return;
       const project = button.getAttribute('data-project');
       const article = button.getAttribute('data-article');
       const payload = project ? all('[data-project-details]').find(el => el.dataset.projectDetails === project) : all('[data-article-details]').find(el => el.dataset.articleDetails === article);
       if (!payload) return;
+      event.preventDefault();
       find('#project-dialog-body').replaceChildren(payload.cloneNode(true));
       projectDialog.setAttribute('aria-label', project ? 'Подробности объекта' : 'Инженерная экспертиза');
       openDialog(projectDialog, button);

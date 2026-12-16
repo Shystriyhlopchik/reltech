@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://npp-reltech.ru/sitemap.xml

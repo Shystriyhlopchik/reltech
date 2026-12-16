@@ -8,6 +8,7 @@ import {rollup} from 'rollup';
 import {transform} from 'esbuild';
 import {transformSync} from '@babel/core';
 import {createEs2015LinkerPlugin} from '@angular/compiler-cli/linker/babel';
+import {prerenderLanding} from './seo.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const projectRequire = createRequire(new URL('../package.json', import.meta.url));
@@ -91,7 +92,7 @@ for (const item of result.output) {
 }
 const css = await Promise.all(['styles.css', 'brand.css', 'geography.css']
   .map(name => readFile(path.join(root, 'src', name), 'utf8')));
-const minified = await transform(css.join('\n'), {loader: 'css', minify: true});
+const minified = await transform(css.join('\n').replaceAll('../public/assets/', 'assets/'), {loader: 'css', minify: true});
 await writeFile(path.join(out, 'styles.css'), minified.code);
 const licensePaths = [
   ['@angular/core', 'LICENSE'],
@@ -109,6 +110,7 @@ const page = await readFile(path.join(root, 'src', 'index.html'), 'utf8');
 await writeFile(path.join(out, 'index.html'), page
   .replace('</head>', '  <link rel="stylesheet" href="styles.css">\n</head>')
   .replace('</body>', `<script type="module" src="${entry.fileName}"></script></body>`));
+prerenderLanding(out);
 for (const name of await readdir(out)) {
   if (name !== entry.fileName && /^main-[a-zA-Z0-9_-]+\.js$/.test(name)) {
     await unlink(path.join(out, name));
